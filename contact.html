@@ -1,52 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Khushi Gupta - B.Tech CSE (AI/ML) student. Reach out via email, phone, LinkedIn, GitHub, or direct message form.">
     <title>Contact - Khushi Gupta</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h2>Khushi Gupta</h2>
-        <nav>
-            <a href="/index.html">Home</a>
-            <a href="/about.html">About</a>
-            <a href="/education.html">Education</a>
-            <a href="/skills.html">Skills</a>
-            <a href="/experience.html">Experience</a>
-            <a href="/contact.html">Contact</a>
-        </nav>
+
+    <!-- Glass Header & Navigation -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span>Khushi Gupta</span>
+                <span class="logo-doodle"><i class="fa-regular fa-face-smile"></i></span>
+            </a>
+
+            <nav class="nav-desktop" id="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="experience.html">Experience</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="btn-resume">
+                    <span>Resume</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
     </header>
 
-    <h1>Contact</h1>
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <div class="page-header">
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-subtitle">Feel free to reach out for research opportunities, internships, collaboration, or general inquiries.</p>
+            </div>
 
-    <p>Feel free to reach out through any of the following:</p>
+            <div class="contact-cards-grid">
+                
+                <div class="contact-info-card">
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+                        <div class="contact-text-group">
+                            <div class="contact-text-label">Email Address</div>
+                            <a href="mailto:khushiigupta2611@gmail.com" class="contact-text-val">khushiigupta2611@gmail.com</a>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-copy" data-tooltip="Copy" onclick="copyToClipboard('khushiigupta2611@gmail.com', this)">Copy</button>
+                </div>
 
-    <ul>
-        <li>Email: <a href="mailto:khushiigupta2611@gmail.com">khushiigupta2611@gmail.com</a></li>
-        <li>Phone: +91-8595843976</li>
-        <li><a href="https://github.com/YOUR-USERNAME" target="_blank">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/YOUR-PROFILE" target="_blank">LinkedIn</a></li>
-        <li><a href="https://leetcode.com/YOUR-USERNAME" target="_blank">LeetCode</a></li>
-    </ul>
+                <div class="contact-info-card">
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-text-group">
+                            <div class="contact-text-label">Phone</div>
+                            <a href="tel:+918595843976" class="contact-text-val">+91-8595843976</a>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-copy" data-tooltip="Copy" onclick="copyToClipboard('+91-8595843976', this)">Copy</button>
+                </div>
 
-    <h2>Send a message</h2>
-    <form>
-        <label for="name">Name</label><br>
-        <input type="text" id="name" name="name"><br><br>
+                <div class="contact-info-card">
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                        <div class="contact-text-group">
+                            <div class="contact-text-label">LinkedIn</div>
+                            <div class="contact-text-val">Connect on LinkedIn</div>
+                        </div>
+                    </div>
+                    <a href="https://www.linkedin.com/in/khushiigupta2611/" target="_blank" rel="noopener" class="btn-copy">Visit</a>
+                </div>
 
-        <label for="email">Email</label><br>
-        <input type="email" id="email" name="email"><br><br>
+                <div class="contact-info-card">
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                        <div class="contact-text-group">
+                            <div class="contact-text-label">GitHub</div>
+                            <div class="contact-text-val">View Repositories</div>
+                        </div>
+                    </div>
+                    <a href="https://github.com/code-with-khushi26" target="_blank" rel="noopener" class="btn-copy">Visit</a>
+                </div>
 
-        <label for="message">Message</label><br>
-        <textarea id="message" name="message" rows="5"></textarea><br><br>
+                <div class="contact-info-card">
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="contact-text-group">
+                            <div class="contact-text-label">LeetCode</div>
+                            <div class="contact-text-val">Coding Profile</div>
+                        </div>
+                    </div>
+                    <a href="https://leetcode.com/u/Khushi26_11/" target="_blank" rel="noopener" class="btn-copy">Visit</a>
+                </div>
 
-        <button type="submit">Send</button>
-    </form>
+                <div class="contact-info-card">
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fa-regular fa-file-lines"></i></div>
+                        <div class="contact-text-group">
+                            <div class="contact-text-label">Resume</div>
+                            <div class="contact-text-val">Curriculum Vitae (PDF)</div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-copy trigger-resume">Preview</button>
+                </div>
 
-    <footer>
-        <p>&copy; 2026 Khushi Gupta</p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Resume Preview Modal -->
+    <div class="modal-overlay" id="resume-modal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>Khushi Gupta — Resume</h2>
+                <button class="modal-close-btn" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Khushi Gupta's current Resume includes details on academic excellence (CGPA 9.42), DRDO research internship, JPMorgan Chase job simulation, and key AI projects.</p>
+                <div class="modal-actions">
+                    <a href="resume.pdf" target="_blank" rel="noopener" class="btn-resume modal-btn-primary">
+                        <span>Open PDF</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                    <a href="resume.pdf" download class="btn-copy modal-btn-secondary">Download PDF</a>
+                    <button type="button" class="btn-copy modal-btn-secondary" onclick="closeResumeModal()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p class="footer-text">&copy; 2026 Khushi Gupta. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/code-with-khushi26" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/khushiigupta2611/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:khushiigupta2611@gmail.com">Email</a>
+            </div>
+        </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

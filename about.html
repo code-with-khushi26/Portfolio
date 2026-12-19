@@ -1,42 +1,288 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About Khushi Gupta - B.Tech CSE (AI/ML) student at The NorthCap University with 9.42 CGPA specializing in Python, Flask, Computer Vision, and Generative AI.">
     <title>About - Khushi Gupta</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <h2>Khushi Gupta</h2>
-        <nav>
-            <a href="/index.html">Home</a>
-            <a href="/about.html">About</a>
-            <a href="/education.html">Education</a>
-            <a href="/skills.html">Skills</a>
-            <a href="/experience.html">Experience</a>
-            <a href="/contact.html">Contact</a>
-        </nav>
+
+    <!-- Glass Header & Navigation -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span>Khushi Gupta</span>
+                <span class="logo-doodle"><i class="fa-regular fa-face-smile"></i></span>
+            </a>
+
+            <nav class="nav-desktop" id="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="education.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="experience.html">Experience</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme"></button>
+                <button class="btn-resume">
+                    <span>Resume</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
     </header>
 
-    <h1>About me</h1>
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
 
-    <p>I'm a third-year B.Tech Computer Science (AI/ML) student at The NorthCap University, Gurugram, with a CGPA of 9.42/10.</p>
+            <!-- Hero Layout Grid: Left Content + Right Polaroid Card -->
+            <section class="about-hero-section">
+                <div class="about-hero-grid">
 
-    <p>I work mainly with Python, Flask, and LangChain, building AI powered applications that combine generative AI, computer vision, and full-stack development. I've applied this through research internships and personal projects, including a multimodal AI platform for defence intelligence and an NLP-based resume analyzer.</p>
+                    <!-- Left Column: Content -->
+                    <div class="about-text-column">
+                        <div class="about-tag">
+                            <span class="tag-dot" aria-hidden="true"></span> ABOUT ME
+                        </div>
 
-    <p>Right now I'm learning HTML and building this portfolio from scratch, one file at a time, to understand the fundamentals of web development before moving on to CSS and JavaScript.</p>
+                        <h1 class="about-hero-title">
+                            Building at the intersection of <span class="text-highlight">AI &amp; software.</span>
+                        </h1>
 
-    <h2>What I'm interested in</h2>
-    <ul>
-        <li>Generative AI and LLM applications</li>
-        <li>Computer vision</li>
-        <li>Full-stack AI software development</li>
-        <li>Solving real-world problems with machine learning</li>
-    </ul>
+                        <div class="about-bio-text">
+                            <p>
+                                I'm an AI/ML developer and software engineering enthusiast who enjoys turning ideas into
+                                systems that are actually useful. I work across Generative AI, computer vision, and
+                                full-stack development, with a focus on building applications that solve practical
+                                problems rather than just demonstrating a technology.
+                            </p>
 
-    <footer>
-        <p>&copy; 2026 Khushi Gupta</p>
+                            <p>
+                                I care about understanding what I'm building — not just making something work, but
+                                understanding why it works, where it can break, and how it can be made better. Whether
+                                I'm working with an LLM, training a computer vision model, or building the backend
+                                behind an application, I like digging into the problem before jumping to the solution.
+                            </p>
+
+                            <!-- Exploring Pill Bar -->
+                            <div class="exploring-pill-bar">
+                                <span class="pill-badge">
+                                    <span class="pulse-dot" aria-hidden="true"></span> CURRENTLY EXPLORING <span
+                                        class="pill-arrow">→</span>
+                                </span>
+                                <div class="pill-tags">
+                                    <span>LLMs</span>
+                                    <span class="pill-dot">•</span>
+                                    <span>RAG</span>
+                                    <span class="pill-dot">•</span>
+                                    <span>AI Systems</span>
+                                </div>
+                            </div>
+
+                            <p>
+                                During my AI/ML internship at DRDO, I got exposure to working on technology in a more
+                                real-world environment. Alongside that, I've built projects around traffic optimization,
+                                resume analysis, intelligence platforms, and road inspection, exploring how AI can turn
+                                messy real-world data into something useful and actionable.
+                            </p>
+
+                            <!-- Quote Callout Box -->
+                            <div class="about-quote-box">
+                                <p class="quote-text">
+                                    When I'm not building something, I'm probably solving a LeetCode problem,
+                                    experimenting with an AI idea, learning something I don't understand yet, or trying
+                                    to turn a "what if?" into a working project.
+                                </p>
+                                <a href="https://leetcode.com/u/Khushi26_11/" target="_blank" rel="noopener"
+                                    class="leetcode-journey-link">
+                                    <span class="link-arrow">→</span> See my LeetCode journey
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Polaroid Photo Card with Doodles -->
+                    <div class="about-photo-column">
+                        <div class="polaroid-wrapper">
+
+                            <!-- Top Handwriting Annotation -->
+                            <div class="handwriting-top">
+                                <span>build things that matter</span>
+                                <svg class="curved-arrow" viewBox="0 0 50 35" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5 5 C 25 5, 35 25, 42 28 M 35 22 L 43 29 L 44 20" stroke="var(--accent)"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+
+                            <!-- Polaroid Card Frame -->
+                            <div class="polaroid-card">
+                                <!-- Top-Left Crown Doodle -->
+                                <div class="crown-doodle">
+                                    <svg viewBox="0 0 40 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5 25 L 35 25 L 38 10 L 27 18 L 20 5 L 13 18 L 2 10 Z"
+                                            stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"
+                                            fill="none" />
+                                        <circle cx="5" cy="8" r="2" fill="var(--accent)" />
+                                        <circle cx="20" cy="3" r="2" fill="var(--accent)" />
+                                        <circle cx="35" cy="8" r="2" fill="var(--accent)" />
+                                    </svg>
+                                </div>
+
+                                <!-- Top-Right Yellow Tape -->
+                                <div class="tape-strip tape-top-right"></div>
+
+                                <!-- Photo -->
+                                <div class="polaroid-img-box">
+                                    <img src="images/khushi.jpeg" alt="Khushi Gupta">
+                                </div>
+
+                                <!-- Bottom-Left Yellow Tape -->
+                                <div class="tape-strip tape-bottom-left"></div>
+                            </div>
+
+                            <!-- Bottom Handwriting Annotation -->
+                            <div class="handwriting-bottom">
+                                <span>curious mind <span class="h-arrow">→</span> building smart systems</span>
+                                <span class="heart-doodle" aria-hidden="true"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Bottom Section: What I Like Building -->
+            <section class="building-section">
+                <h2 class="building-section-title">
+                    What I Like Building
+                </h2>
+
+                <div class="building-grid">
+
+                    <!-- Card 01 -->
+                    <div class="building-card">
+                        <div class="card-header">
+                            <span class="card-num">01</span>
+                            <div class="card-icon-box">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                        </div>
+                        <h3 class="card-title">Generative AI &amp; LLMs</h3>
+                        <div class="card-line"></div>
+                        <p class="card-desc">
+                            LLM applications, RAG pipelines, and systems that make information easier to access and use.
+                        </p>
+                    </div>
+
+                    <!-- Card 02 -->
+                    <div class="building-card">
+                        <div class="card-header">
+                            <span class="card-num">02</span>
+                            <div class="card-icon-box">
+                                <i class="fa-regular fa-eye"></i>
+                            </div>
+                        </div>
+                        <h3 class="card-title">Computer Vision</h3>
+                        <div class="card-line"></div>
+                        <p class="card-desc">
+                            Object detection and visual intelligence for real-world problems like traffic and road
+                            inspection.
+                        </p>
+                    </div>
+
+                    <!-- Card 03 -->
+                    <div class="building-card">
+                        <div class="card-header">
+                            <span class="card-num">03</span>
+                            <div class="card-icon-box">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                        </div>
+                        <h3 class="card-title">AI Engineering</h3>
+                        <div class="card-line"></div>
+                        <p class="card-desc">
+                            Connecting models, APIs, databases and interfaces into usable products.
+                        </p>
+                    </div>
+
+                    <!-- Card 04 -->
+                    <div class="building-card">
+                        <div class="card-header">
+                            <span class="card-num">04</span>
+                            <div class="card-icon-box">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                        </div>
+                        <h3 class="card-title">Problem Solving</h3>
+                        <div class="card-line"></div>
+                        <p class="card-desc">
+                            Exploring ML applications while continuously strengthening my software engineering
+                            fundamentals.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Resume Preview Modal -->
+    <div class="modal-overlay" id="resume-modal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2>Khushi Gupta — Resume</h2>
+                <button class="modal-close-btn" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Khushi Gupta's current Resume includes details on academic excellence (CGPA 9.42), DRDO research
+                    internship, JPMorgan Chase job simulation, and key AI projects.</p>
+                <div class="modal-actions">
+                    <a href="resume.pdf" target="_blank" rel="noopener" class="btn-resume modal-btn-primary">
+                        <span>Open PDF</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                    <a href="resume.pdf" download class="btn-copy modal-btn-secondary">Download PDF</a>
+                    <button type="button" class="btn-copy modal-btn-secondary" onclick="closeResumeModal()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p class="footer-text">&copy; 2026 Khushi Gupta. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/code-with-khushi26" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/khushiigupta2611/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:khushiigupta2611@gmail.com">Email</a>
+            </div>
+        </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
