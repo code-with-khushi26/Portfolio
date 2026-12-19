@@ -281,7 +281,7 @@ document.addEventListener('DOMContentLoaded', () => {
         '.hero-col-left',
         '.hero-col-center',
         '.hero-col-right',
-        '.hero-stats-strip',
+        '.ecosystem-bar',
         '.hero-photo-container',
         '.hero-info-col',
         '.hero-quote-col',
@@ -366,7 +366,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     if (hasFinePointer && !prefersReducedMotion) {
         const interactiveCards = document.querySelectorAll(
-            '.spotlight-card, .building-card, .education-card, .skill-group, .work-card, .project-card, .contact-info-card'
+            '.building-card, .education-card, .skill-group, .work-card, .project-card, .contact-info-card'
         );
 
         interactiveCards.forEach(card => {

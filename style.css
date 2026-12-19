@@ -674,16 +674,31 @@ img {
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
     padding: 26px;
-    box-shadow: var(--card-shadow);
+    box-shadow: none;
     display: flex;
     flex-direction: column;
-    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .spotlight-card:hover {
-    transform: translateY(-4px);
-    border-color: var(--border-glow);
-    box-shadow: var(--card-shadow-hover);
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: none;
+}
+
+.spotlight-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.spotlight-index {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-muted);
 }
 
 .spotlight-tag {
@@ -694,8 +709,6 @@ img {
     background: var(--accent-light);
     padding: 4px 10px;
     border-radius: var(--radius-sm);
-    align-self: flex-start;
-    margin-bottom: 14px;
 }
 
 .spotlight-card h3 {
@@ -2716,7 +2729,6 @@ a.contact-text-val:hover {
 }
 
 /* Interactive Card Spotlight Sheen + 3D Tilt (Desktop Hover) */
-.spotlight-card,
 .building-card,
 .education-card,
 .skill-group,
@@ -2734,7 +2746,6 @@ a.contact-text-val:hover {
     overflow: visible;
 }
 
-.spotlight-card::after,
 .building-card::after,
 .skill-group::after,
 .work-card::after,
@@ -2755,7 +2766,6 @@ a.contact-text-val:hover {
     transition: opacity 0.32s ease;
 }
 
-[data-theme="light"] .spotlight-card::after,
 [data-theme="light"] .building-card::after,
 [data-theme="light"] .skill-group::after,
 [data-theme="light"] .work-card::after,
@@ -2769,7 +2779,6 @@ a.contact-text-val:hover {
     );
 }
 
-.spotlight-card.is-hovered,
 .building-card.is-hovered,
 .education-card.is-hovered,
 .skill-group.is-hovered,
@@ -2781,7 +2790,6 @@ a.contact-text-val:hover {
     box-shadow: var(--card-shadow-hover);
 }
 
-.spotlight-card.is-hovered::after,
 .building-card.is-hovered::after,
 .skill-group.is-hovered::after,
 .work-card.is-hovered::after,
@@ -2946,4 +2954,122 @@ a.contact-text-val:hover {
     .sparkle-canvas {
         display: none !important;
     }
+}
+
+/* ==========================================================================
+   16. Header Quick Links, Zenity-Inspired Ecosystem Bar & Compact Contact Grid
+   ========================================================================== */
+.header-socials {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding-left: 6px;
+    border-left: 1px solid var(--border-color);
+}
+
+.header-social-link {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.96rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.header-social-link:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-light);
+}
+
+@media (max-width: 640px) {
+    .header-socials {
+        display: none;
+    }
+}
+
+/* Zenity-Inspired Core Architecture Strip */
+.ecosystem-bar {
+    margin-top: 12px;
+    padding: 16px 22px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px 20px;
+}
+
+.ecosystem-label {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.ecosystem-items {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+}
+
+.ecosystem-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.ecosystem-item i {
+    color: var(--accent);
+    font-size: 0.9rem;
+}
+
+/* Section Header Row with Action Link */
+.section-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.section-header-row .section-heading {
+    margin-bottom: 0;
+}
+
+.section-more-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--accent);
+    transition: gap 0.2s ease, color 0.2s ease;
+    white-space: nowrap;
+}
+
+.section-more-link:hover {
+    gap: 12px;
+    color: var(--gold-text);
+}
+
+/* Compact 3-Card Contact Grid */
+.contact-cards-grid--compact {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
 }
