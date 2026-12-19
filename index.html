@@ -56,85 +56,92 @@
     <main class="main-content">
         <div class="container">
             
-            <!-- Hero Section -->
-            <section class="hero-wrapper">
-                <div class="hero-main-layout">
-                    
-                    <!-- Left Column: Photo Card with Yellow Brush & Crown -->
-                    <div class="hero-photo-container">
-                        <div class="yellow-brush-shape"></div>
-                        
-                        <div class="polaroid-frame">
-                            <div class="crown-doodle">
-                                <svg width="42" height="34" viewBox="0 0 50 40" fill="none">
-                                    <path d="M5 32 L12 12 L25 24 L38 12 L45 32 Z" fill="none" stroke="#F5B800" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <circle cx="12" cy="9" r="3" fill="#F5B800" />
-                                    <circle cx="25" cy="4" r="3" fill="#F5B800" />
-                                    <circle cx="38" cy="9" r="3" fill="#F5B800" />
-                                </svg>
-                            </div>
-                            <img src="images/khushi.jpeg" alt="Portrait of Khushi Gupta" class="hero-avatar-img">
+            <!-- Hero Section (Editorial Centered-Portrait Layout) -->
+            <section class="hero-wrapper hero-editorial">
+                <div class="hero-editorial-grid">
+
+                    <!-- Left Column: Role Eyebrow, Bold Stacked Name, Credential Line -->
+                    <div class="hero-col-left">
+                        <div class="hero-eyebrow">
+                            AI &amp; SOFTWARE ENGINEER
                         </div>
 
-                        <div class="photo-handwritten-note">
-                            <span class="note-arrow">⤹</span>
-                            <span>Curious mind - Building smart Software</span>
-                            
+                        <h1 class="hero-display-name">
+                            <span>KHUSHI</span>
+                            <span>GUPTA<span class="name-dot">.</span></span>
+                        </h1>
+
+                        <p class="hero-credential">
+                            B.Tech CSE (AI/ML) &middot; 9.42 CGPA &middot; The NorthCap University
+                        </p>
+                    </div>
+
+                    <!-- Center Column: Seamless Cutout Portrait -->
+                    <div class="hero-col-center">
+                        <div class="portrait-backdrop-glow" aria-hidden="true"></div>
+                        <div class="hero-cutout-wrap">
+                            <img src="images/khushi-cutout.png" alt="Portrait of Khushi Gupta" class="hero-cutout-img">
                         </div>
                     </div>
 
-                    <!-- Middle Column: Name, Subtitles, Bio, Stats Row -->
-                    <div class="hero-info-col">
-                        <div class="handwritten-greeting">
-                            Hi, I'm
+                    <!-- Right Column: Status, Bold Stacked Motto, Bio, Quote & Actions -->
+                    <div class="hero-col-right">
+                        <div class="hero-status">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>OPEN FOR NEW PROJECTS</span>
                         </div>
-                        
-                        <h1 class="hero-name">Khushi <span class="yellow-highlight">Gupta</span></h1>
-                        
-                        <div class="hero-subtitles">
-                            <span>AI Developer</span>
-                            <span class="bullet-dot">•</span>
-                            <span>Software Engineering</span>
-                            <span class="bullet-dot">•</span>
-                            <span>Generative AI</span>
+
+                        <div class="hero-motto" aria-label="Code. Build. Impact.">
+                            <span>CODE.</span>
+                            <span>BUILD.</span>
+                            <span class="motto-accent">IMPACT.</span>
                         </div>
-                        
+
                         <p class="hero-bio">
                             I build practical AI systems that solve real world problems — from computer vision to LLM-powered applications.
                         </p>
-                        
-                        <div class="stats-pills-row">
-                            <div class="stat-item">
-                                <div class="stat-icon"><i class="fa-solid fa-building-columns"></i></div>
-                                <div>
-                                    <div class="stat-title">The NorthCap University</div>
-                                    <div class="stat-desc">B.Tech CSE (AI/ML)</div>
-                                </div>
-                            </div>
-                            <div class="stat-divider"></div>
-                            <div class="stat-item">
-                                <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                                <div>
-                                    <div class="stat-title">9.42 / 10</div>
-                                    <div class="stat-desc">CGPA</div>
-                                </div>
-                            </div>
-                            <div class="stat-divider"></div>
-                            <div class="stat-item">
-                                <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
-                                <div>
-                                    <div class="stat-title">DRDO</div>
-                                    <div class="stat-desc">AI/ML Intern</div>
-                                </div>
-                            </div>
+
+                        <p class="hero-quote-line">
+                            &ldquo;Small steps in code, big leaps in impact.&rdquo;
+                        </p>
+
+                        <div class="hero-cta-group">
+                            <a href="experience.html" class="hero-cta-primary">
+                                <span>View Experience</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <a href="contact.html" class="hero-cta-secondary">
+                                <span>Get In Touch</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
                         </div>
                     </div>
 
-                    <!-- Right Column: Handwritten Quote -->
-                    <div class="hero-quote-col">
-                        <div class="handwritten-quote-card">
-                            <p>"Small steps in code, Big leaps in impact"</p>
-                            <span class="smiley-doodle" aria-hidden="true"><i class="fa-regular fa-face-smile"></i></span>
+                </div>
+
+                <!-- Compact Stats Strip Below Hero -->
+                <div class="stats-pills-row hero-stats-strip">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-building-columns"></i></div>
+                        <div>
+                            <div class="stat-title">The NorthCap University</div>
+                            <div class="stat-desc">B.Tech CSE (AI/ML)</div>
+                        </div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div>
+                            <div class="stat-title">9.42 / 10</div>
+                            <div class="stat-desc">CGPA</div>
+                        </div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div>
+                            <div class="stat-title">DRDO</div>
+                            <div class="stat-desc">AI/ML Intern</div>
                         </div>
                     </div>
                 </div>

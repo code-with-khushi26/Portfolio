@@ -278,6 +278,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // 8. Staggered Scroll Reveal Animations
     // ----------------------------------------------------
     const revealSelectors = [
+        '.hero-col-left',
+        '.hero-col-center',
+        '.hero-col-right',
+        '.hero-stats-strip',
         '.hero-photo-container',
         '.hero-info-col',
         '.hero-quote-col',
@@ -588,5 +592,69 @@ document.addEventListener('DOMContentLoaded', () => {
             lastTrailX = null;
             lastTrailY = null;
         }, { passive: true });
+    }
+
+    // ----------------------------------------------------
+    // 11. Interactive About Page (Tabs, Exploring Pills & Focus Cards)
+    // ----------------------------------------------------
+    const aboutTabs = document.querySelectorAll('.about-tab');
+    const aboutPanels = document.querySelectorAll('.about-tab-panel');
+    if (aboutTabs.length > 0) {
+        aboutTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.getAttribute('data-about-tab');
+                aboutTabs.forEach(t => {
+                    const isActive = t === tab;
+                    t.classList.toggle('active', isActive);
+                    t.setAttribute('aria-selected', String(isActive));
+                });
+                aboutPanels.forEach(panel => {
+                    const match = panel.getAttribute('data-about-panel') === target;
+                    panel.hidden = !match;
+                    panel.classList.toggle('active', match);
+                });
+            });
+        });
+    }
+
+    const explorePills = document.querySelectorAll('.explore-pill');
+    const exploreDetail = document.getElementById('explore-detail');
+    if (explorePills.length > 0 && exploreDetail) {
+        explorePills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                explorePills.forEach(p => p.classList.remove('active'));
+                pill.classList.add('active');
+                const text = pill.getAttribute('data-explore') || '';
+                const colonIdx = text.indexOf(':');
+                if (colonIdx !== -1) {
+                    const label = text.slice(0, colonIdx + 1);
+                    const rest = text.slice(colonIdx + 1);
+                    exploreDetail.innerHTML = '';
+                    const strong = document.createElement('strong');
+                    strong.textContent = label;
+                    exploreDetail.appendChild(strong);
+                    exploreDetail.appendChild(document.createTextNode(rest));
+                } else {
+                    exploreDetail.textContent = text;
+                }
+            });
+        });
+    }
+
+    const focusCards = document.querySelectorAll('.interactive-focus-card');
+    if (focusCards.length > 0) {
+        focusCards.forEach(card => {
+            const activate = () => {
+                focusCards.forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+            };
+            card.addEventListener('click', activate);
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    activate();
+                }
+            });
+        });
     }
 });

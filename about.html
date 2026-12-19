@@ -58,7 +58,7 @@
             <section class="about-hero-section">
                 <div class="about-hero-grid">
 
-                    <!-- Left Column: Content -->
+                    <!-- Left Column: Interactive Content -->
                     <div class="about-text-column">
                         <div class="about-tag">
                             <span class="tag-dot" aria-hidden="true"></span> ABOUT ME
@@ -68,55 +68,62 @@
                             Building at the intersection of <span class="text-highlight">AI &amp; software.</span>
                         </h1>
 
-                        <div class="about-bio-text">
-                            <p>
-                                I'm an AI/ML developer and software engineering enthusiast who enjoys turning ideas into
-                                systems that are actually useful. I work across Generative AI, computer vision, and
-                                full-stack development, with a focus on building applications that solve practical
-                                problems rather than just demonstrating a technology.
-                            </p>
+                        <!-- Interactive Bio Tabs -->
+                        <div class="about-tabs" role="tablist" aria-label="About Khushi">
+                            <button type="button" class="about-tab active" role="tab" aria-selected="true" data-about-tab="who">Who I Am</button>
+                            <button type="button" class="about-tab" role="tab" aria-selected="false" data-about-tab="how">How I Work</button>
+                            <button type="button" class="about-tab" role="tab" aria-selected="false" data-about-tab="beyond">Beyond Code</button>
+                        </div>
 
-                            <p>
-                                I care about understanding what I'm building — not just making something work, but
-                                understanding why it works, where it can break, and how it can be made better. Whether
-                                I'm working with an LLM, training a computer vision model, or building the backend
-                                behind an application, I like digging into the problem before jumping to the solution.
-                            </p>
-
-                            <!-- Exploring Pill Bar -->
-                            <div class="exploring-pill-bar">
-                                <span class="pill-badge">
-                                    <span class="pulse-dot" aria-hidden="true"></span> CURRENTLY EXPLORING <span
-                                        class="pill-arrow">→</span>
-                                </span>
-                                <div class="pill-tags">
-                                    <span>LLMs</span>
-                                    <span class="pill-dot">•</span>
-                                    <span>RAG</span>
-                                    <span class="pill-dot">•</span>
-                                    <span>AI Systems</span>
+                        <div class="about-tab-panels">
+                            <div class="about-tab-panel active" data-about-panel="who">
+                                <p>
+                                    B.Tech CSE (AI/ML) student (9.42 CGPA) and former DRDO AI/ML intern turning ideas into practical software across Generative AI, computer vision, and full-stack Python.
+                                </p>
+                                <div class="about-quick-facts">
+                                    <span class="fact-chip">9.42 CGPA</span>
+                                    <span class="fact-chip">DRDO Intern</span>
+                                    <span class="fact-chip">Full-Stack AI</span>
                                 </div>
                             </div>
 
-                            <p>
-                                During my AI/ML internship at DRDO, I got exposure to working on technology in a more
-                                real-world environment. Alongside that, I've built projects around traffic optimization,
-                                resume analysis, intelligence platforms, and road inspection, exploring how AI can turn
-                                messy real-world data into something useful and actionable.
-                            </p>
-
-                            <!-- Quote Callout Box -->
-                            <div class="about-quote-box">
-                                <p class="quote-text">
-                                    When I'm not building something, I'm probably solving a LeetCode problem,
-                                    experimenting with an AI idea, learning something I don't understand yet, or trying
-                                    to turn a "what if?" into a working project.
+                            <div class="about-tab-panel" data-about-panel="how" hidden>
+                                <p>
+                                    I dig into why a system works and where it can break—connecting YOLOv8 vision models, LLM/RAG pipelines, and Flask APIs into reliable, usable products.
                                 </p>
-                                <a href="https://leetcode.com/u/Khushi26_11/" target="_blank" rel="noopener"
-                                    class="leetcode-journey-link">
+                                <div class="about-quick-facts">
+                                    <span class="fact-chip">LLMs &amp; RAG</span>
+                                    <span class="fact-chip">OpenCV &amp; YOLOv8</span>
+                                    <span class="fact-chip">Flask &amp; APIs</span>
+                                </div>
+                            </div>
+
+                            <div class="about-tab-panel" data-about-panel="beyond" hidden>
+                                <p>
+                                    Outside shipping projects, I'm solving LeetCode problems, testing new AI ideas, or turning a quick &ldquo;what if?&rdquo; into a working prototype.
+                                </p>
+                                <a href="https://leetcode.com/u/Khushi26_11/" target="_blank" rel="noopener" class="leetcode-journey-link">
                                     <span class="link-arrow">→</span> See my LeetCode journey
                                 </a>
                             </div>
+                        </div>
+
+                        <!-- Interactive Exploring Pill Bar -->
+                        <div class="exploring-interactive">
+                            <div class="exploring-pill-bar">
+                                <span class="pill-badge">
+                                    <span class="pulse-dot" aria-hidden="true"></span> EXPLORING <span class="pill-arrow">→</span>
+                                </span>
+                                <div class="pill-tags" role="group" aria-label="Topics currently exploring">
+                                    <button type="button" class="explore-pill active" data-explore="LLMs: Building structured prompt workflows, tool use, and fast inference apps.">LLMs</button>
+                                    <button type="button" class="explore-pill" data-explore="RAG: Designing retrieval pipelines that ground answers in real documents.">RAG</button>
+                                    <button type="button" class="explore-pill" data-explore="Vision: Real-time detection and visual inspection using OpenCV and YOLOv8.">Vision</button>
+                                    <button type="button" class="explore-pill" data-explore="AI Systems: Connecting models, databases, and clean UIs end-to-end.">AI Systems</button>
+                                </div>
+                            </div>
+                            <p class="explore-detail" id="explore-detail">
+                                <strong>LLMs:</strong> Building structured prompt workflows, tool use, and fast inference apps.
+                            </p>
                         </div>
                     </div>
 
@@ -181,7 +188,7 @@
                 <div class="building-grid">
 
                     <!-- Card 01 -->
-                    <div class="building-card">
+                    <div class="building-card interactive-focus-card active" tabindex="0">
                         <div class="card-header">
                             <span class="card-num">01</span>
                             <div class="card-icon-box">
@@ -191,12 +198,15 @@
                         <h3 class="card-title">Generative AI &amp; LLMs</h3>
                         <div class="card-line"></div>
                         <p class="card-desc">
-                            LLM applications, RAG pipelines, and systems that make information easier to access and use.
+                            LLM apps and RAG pipelines that turn raw text into clear answers.
                         </p>
+                        <div class="card-focus-tags">
+                            <span>LangChain</span><span>Groq</span><span>Gemini</span>
+                        </div>
                     </div>
 
                     <!-- Card 02 -->
-                    <div class="building-card">
+                    <div class="building-card interactive-focus-card" tabindex="0">
                         <div class="card-header">
                             <span class="card-num">02</span>
                             <div class="card-icon-box">
@@ -206,13 +216,15 @@
                         <h3 class="card-title">Computer Vision</h3>
                         <div class="card-line"></div>
                         <p class="card-desc">
-                            Object detection and visual intelligence for real-world problems like traffic and road
-                            inspection.
+                            Real-time object detection for traffic and road inspection.
                         </p>
+                        <div class="card-focus-tags">
+                            <span>YOLOv8</span><span>OpenCV</span><span>Python</span>
+                        </div>
                     </div>
 
                     <!-- Card 03 -->
-                    <div class="building-card">
+                    <div class="building-card interactive-focus-card" tabindex="0">
                         <div class="card-header">
                             <span class="card-num">03</span>
                             <div class="card-icon-box">
@@ -222,12 +234,15 @@
                         <h3 class="card-title">AI Engineering</h3>
                         <div class="card-line"></div>
                         <p class="card-desc">
-                            Connecting models, APIs, databases and interfaces into usable products.
+                            Wiring models, REST APIs, and databases into clean products.
                         </p>
+                        <div class="card-focus-tags">
+                            <span>Flask</span><span>SQL</span><span>REST APIs</span>
+                        </div>
                     </div>
 
                     <!-- Card 04 -->
-                    <div class="building-card">
+                    <div class="building-card interactive-focus-card" tabindex="0">
                         <div class="card-header">
                             <span class="card-num">04</span>
                             <div class="card-icon-box">
@@ -237,9 +252,11 @@
                         <h3 class="card-title">Problem Solving</h3>
                         <div class="card-line"></div>
                         <p class="card-desc">
-                            Exploring ML applications while continuously strengthening my software engineering
-                            fundamentals.
+                            Sharpening DSA and core CS fundamentals alongside ML builds.
                         </p>
+                        <div class="card-focus-tags">
+                            <span>DSA</span><span>C++</span><span>OOP</span>
+                        </div>
                     </div>
 
                 </div>
